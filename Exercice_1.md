@@ -26,10 +26,14 @@ Bienvenue dans ce premier atelier sur les **Media Queries** ! L'objectif est d'a
 * **Titre `<h1>`** : Passe en majuscules avec une taille augmentée à `3em`.
 * **Grille de cartes** : Les cartes passent sur **2 colonnes**.
 
+![Tab](/images/mes-destinations-tablette.png "Tab")
+
 ### 3. Version Smartphone (`max-width: 576px`)
 * **Titre `<h1>`** : La taille diminue à `2em` pour rester bien lisible sans déborder.
 * **Menu** : Les liens s'empilent verticalement les uns sous les autres.
 * **Grille de cartes** : Chaque carte prend toute la largeur disponible, soit **1 seule colonne**.
+
+![Tel](/images/mes-destinations-smartphone.png "Tel")
 
 ---
 
