@@ -29,7 +29,7 @@ Dans cet exercice, tu vas faire évoluer une barre de navigation complète à tr
 * Un espacement de `20px` sépare proprement le titre du groupe de liens.
 * Les liens restent alignés horizontalement côte à côte.
 
-<img src="images/menu-tablette.png" alt="tab" width="500"/>
+<img src="images/menu-tablette.png" alt="tab" width="600"/>
 
 ### 3. Version Smartphone (`max-width: 576px`)
 * **Alignement** : Le `header` reste en colonne mais aligne cette fois tout son contenu à gauche.
@@ -37,7 +37,7 @@ Dans cet exercice, tu vas faire évoluer une barre de navigation complète à tr
 * **Espacement des liens** : Les liens ont un padding horizontal de `10px` et s'alignent à gauche.
 * **Ligne de séparation** : Grâce à `:first-child`, une fine bordure apparaît au-dessus du premier lien (`Accueil`) avec un espacement de `20px` pour bien délimiter la navigation.
 
-<img src="images/menu-smartphone.png" alt="Tel" width="300"/>
+<img src="images/menu-smartphone.png" alt="Tel" width="400"/>
 
 ---
 
