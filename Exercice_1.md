@@ -19,7 +19,7 @@ Bienvenue dans ce premier atelier sur les **Media Queries** ! L'objectif est d'a
 * **Menu** : Les liens sont alignés horizontalement avec un espacement de `20px`.
 * **Grille de cartes** : Les 4 cartes s'affichent **sur une seule ligne** (environ 23% de largeur chacune).
 
-![PC](/images/mes-destinations-pc.png "PC")
+<img src="images/mes-destinations-pc.png" alt="PC" width="800"/>
 
 ### 2. Version Tablette (`max-width: 992px`)
 * **Header** : Le titre et le menu s'empilent verticalement.
