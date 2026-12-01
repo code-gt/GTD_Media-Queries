@@ -1,11 +1,12 @@
 # Exercice 2 : Menu Coffee Shop en Responsive
 
 Dans cet exercice, tu vas travailler sur une carte de boissons.  
-Ici, le responsive ne sert pas juste à redimensionner des blocs : **on change complètement la disposition interne des cartes** selon l'appareil.
+Ici, le responsive ne sert pas juste à redimensionner des blocs :  
+**on change complètement la disposition interne des cartes** selon l'appareil.
 
 ---
 
-## Objectifs pédagogiques
+## Objectifs
 
 - Maîtriser le passage d'une disposition verticale à une disposition horizontale dans un composant.
 - Combiner des conteneurs Flexbox imbriqués.
@@ -23,7 +24,7 @@ Ici, le responsive ne sert pas juste à redimensionner des blocs : **on change c
 
 ### 2. Version Tablette (`max-width: 1024px`)
 * Chaque carte s'élargit pour prendre presque toute la largeur de l'écran.
-* **Changement de layout interne** : La carte devient un conteneur flex ! L'image vient se placer à gauche (50% de la largeur) et le texte/bouton se placent à droite.
+* **Changement de layout interne** : La carte devient un conteneur flex ! L'image vient se placer à gauche et le texte/bouton se placent à droite.
 
 <img src="images/cafe-tablette.png" alt="Tab" width="500"/>
 
