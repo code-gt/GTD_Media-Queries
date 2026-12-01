@@ -21,7 +21,7 @@ Dans cet exercice, tu vas faire évoluer une barre de navigation complète à tr
 * **Menu** : Les liens sont horizontaux avec un espacement de `10px` entre eux.
 * **Effet de survol** : La couleur passe en orange doux (`#ffcc80`).
 
-<img src="images/menu-pc.png" alt="PC" width="800"/>
+<img src="images/menu-pc.png" alt="PC" width="100%"/>
 
 ### 2. Version Tablette (`max-width: 992px`)
 * **Changement d'axe** : Le `header` bascule en colonne.
