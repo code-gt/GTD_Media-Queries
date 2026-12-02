@@ -4,7 +4,6 @@
         color: #222;
         margin: 0;
         padding-bottom: 80px;
-
     }
 
     header {
@@ -25,7 +24,6 @@
         padding: 10px;
         margin: 10px;
         background-color: #fff;
-
     }
 
     .card img {
@@ -48,47 +46,8 @@
         background-color: darkgreen;
         padding: 10px;
         color: white;
-        ;
     }
 
+    /* CSS mode Tablette 1024px */ 
 
-    @media (max-width: 1024px) {
-        .cartes {
-            display: flex;
-            flex-wrap: wrap;
-        }
-
-        .card {
-            flex: 90%;
-            display: flex;
-
-        }
-
-        .card img {
-            width: 50%;
-            padding-right: 20px;
-        }
-
-    }
-
-    @media (max-width: 576px) {
-        .card {
-            flex: 90%;
-            display: block;
-        }
-
-        .card img {
-            width: 100%;
-        }
-
-        .card h3 {
-            text-align: center;
-        }
-
-        .card button {
-            margin: auto;
-            display: block;
-        }
-
-
-    }
+    /* CSS mode Smartphone 576px */ 
