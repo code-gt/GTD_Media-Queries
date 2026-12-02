@@ -1,4 +1,3 @@
-
 body {
   margin: 0;
   font-family: Arial;
@@ -45,31 +44,12 @@ main {
   text-align: center;
 }
 
+/* CSS mode 992px */
 @media (max-width: 992px) {
-  header {
-    flex-direction: column;
-  }
 
-  h1 {
-    font-size: 3em;
-    text-transform: uppercase;
-  }
-
-  .carte {
-     width: 46%;
-  }
 }
 
+/* CSS mode 576px */
 @media (max-width: 576px) {
-    h1 {
-    font-size: 2em;
-  }
-
-  .carte {
-    width: 96%;
-  }
-
-  nav {
-    flex-direction: column;
-  }
+   
 }
