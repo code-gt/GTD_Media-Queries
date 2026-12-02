@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* MENU */
+
+header {
+  background: #245b78;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+}
+
+/* EFFET AU SURVOL */
+
+nav a:hover {
+  color: #ffcc80;
+}
+
+
+
+@media (max-width: 992px) {
+header {
+  flex-direction: column;
+  gap: 20px;
+}
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+}
+
+@media (max-width: 576px) {
+    header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  nav {
+    flex-direction: column;
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  nav a {
+    padding: 0 10px;
+    text-align: left;
+
+  }
+
+  nav a:first-child {
+        border-top: 1px solid #ffffff55;
+        padding-top: 20px;
+        margin-top: 20px;
+  }
+}

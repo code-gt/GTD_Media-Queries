@@ -1,0 +1,87 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: white;
+}
+
+header {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* BLOCS EN LIGNE SUR DESKTOP */
+.bloc {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 60px;
+}
+
+/* Inverse l'ordre sur PC pour faire le zig-zag */
+.bloc.inverse {
+    flex-direction: row-reverse;
+}
+
+.visuel, .texte {
+    flex: 1;
+}
+
+.visuel img {
+    width: 100%;
+    border-radius: 10px;
+    display: block;
+}
+
+.texte h2 {
+    color: #38bdf8;
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.texte p {
+    line-height: 1.6;
+    margin-bottom: 20px;
+    color: #cbd5e1;
+}
+
+button {
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* ===================================== */
+/* MODE MOBILE (<= 768px)                */
+/* ===================================== */
+@media (max-width: 768px) {
+    .bloc, .bloc.inverse {
+        /* Les deux blocs repassent en colonne classique */
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .texte {
+        text-align: center;
+    }
+
+    button {
+        width: 100%;
+        padding: 14px; /* Plus facile à toucher au doigt */
+    }
+}

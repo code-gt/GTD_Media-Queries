@@ -1,0 +1,94 @@
+    body {
+        background-color: #eee;
+        font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+        color: #222;
+        margin: 0;
+        padding-bottom: 80px;
+
+    }
+
+    header {
+        background-color: darkgreen;
+        padding: 30px 0;
+        color: white;
+        text-align: center;
+        margin-bottom: 40px;
+    }
+
+    .cartes {
+        display: flex;
+    }
+
+    .card {
+        flex: 1;
+        border-radius: 15px;
+        padding: 10px;
+        margin: 10px;
+        background-color: #fff;
+
+    }
+
+    .card img {
+        width: 100%;
+        border-radius: 10px;
+    }
+
+    .card hr {
+        width: 15%;
+        opacity: 1;
+        background-color: darkgreen;
+        border: none;
+        height: 3px;
+        margin-left: 0;
+    }
+
+    .card button {
+        border: none;
+        border-radius: 10px;
+        background-color: darkgreen;
+        padding: 10px;
+        color: white;
+        ;
+    }
+
+
+    @media (max-width: 1024px) {
+        .cartes {
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            flex: 90%;
+            display: flex;
+
+        }
+
+        .card img {
+            width: 50%;
+            padding-right: 20px;
+        }
+
+    }
+
+    @media (max-width: 576px) {
+        .card {
+            flex: 90%;
+            display: block;
+        }
+
+        .card img {
+            width: 100%;
+        }
+
+        .card h3 {
+            text-align: center;
+        }
+
+        .card button {
+            margin: auto;
+            display: block;
+        }
+
+
+    }

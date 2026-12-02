@@ -1,0 +1,75 @@
+
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #eeeeee;
+}
+
+header {
+  background: #245b78;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+main {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 20px;
+}
+
+.carte {
+  background: white;
+  padding: 10px;
+  width: 23%;
+}
+
+.carte img {
+  width: 100%;
+}
+
+.carte h2 {
+  text-align: center;
+}
+
+@media (max-width: 992px) {
+  header {
+    flex-direction: column;
+  }
+
+  h1 {
+    font-size: 3em;
+    text-transform: uppercase;
+  }
+
+  .carte {
+     width: 46%;
+  }
+}
+
+@media (max-width: 576px) {
+    h1 {
+    font-size: 2em;
+  }
+
+  .carte {
+    width: 96%;
+  }
+
+  nav {
+    flex-direction: column;
+  }
+}
