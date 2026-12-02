@@ -40,40 +40,8 @@ nav a:hover {
 }
 
 
+/* Mode 992px */
 
-@media (max-width: 992px) {
-header {
-  flex-direction: column;
-  gap: 20px;
-}
-nav a {
-  color: white;
-  text-decoration: none;
-}
 
-}
+/* Mode 576px */
 
-@media (max-width: 576px) {
-    header {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-
-  nav {
-    flex-direction: column;
-    width: 100%;
-    justify-content: flex-start;
-  }
-
-  nav a {
-    padding: 0 10px;
-    text-align: left;
-
-  }
-
-  nav a:first-child {
-        border-top: 1px solid #ffffff55;
-        padding-top: 20px;
-        margin-top: 20px;
-  }
-}
