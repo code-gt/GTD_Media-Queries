@@ -17,15 +17,15 @@ Le défi ? Obtenir cette alternance sur grand écran **sans casser la logique de
 
 ## Le problème à résoudre
 
-Au départ, vos deux blocs sont construits de la même façon dans le HTML :
+Au départ, tes deux blocs sont construits de la même façon dans le HTML :
 1. L'image
 2. Le texte
 
-Si vous échangez le texte et l'image directement dans le HTML du deuxième bloc pour créer le zig-zag sur PC, que va-t-il se passer sur smartphone ?  
+Si tu échanges le texte et l'image directement dans le HTML du deuxième bloc pour créer le zig-zag sur PC, que va-t-il se passer sur smartphone ?  
 
 Le premier bloc affichera l'**image puis le texte**, mais le second affichera le **texte puis l'image** ! La cohérence visuelle sera rompue.
 
-**La bonne pratique de pro :** conserver la même structure HTML (image toujours en premier) et gérer l'inversion visuelle **exclusivement en CSS**.
+**La bonne pratique de pro :** conserve la même structure HTML (image toujours en premier) et gère l'inversion visuelle **exclusivement en CSS**.
 
 ---
 
